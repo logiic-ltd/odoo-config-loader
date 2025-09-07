@@ -1,0 +1,7 @@
+
+external_id,name,type,code,default_account_external_id
+JRN_OUTPAT,Outpatient Services,sale,OUTP,ACC_CONSULT
+JRN_DIAG,Diagnostics,sale,DIAG,ACC_LAB
+JRN_RAD,Radiology,sale,RAD,ACC_IMG
+JRN_INPAT,Inpatient/Admission,sale,INPT,ACC_INPAT
+JRN_PHARM,Pharmacy,sale,PHAR,ACC_PHARM

@@ -1,0 +1,4 @@
+
+external_id,name,currency,discount_policy
+PL_SELF_PAY,Self-Pay,RWF,without_discount
+PL_RAMA,RAMA Tariff,RWF,without_discount

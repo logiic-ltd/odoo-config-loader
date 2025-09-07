@@ -1,0 +1,7 @@
+
+[project]
+name = "odoo-config-loader"
+version = "0.1.0"
+description = "CSV-driven Odoo configuration loader for hospital billing (Bahmni)."
+requires-python = ">=3.9"
+dependencies = ["python-dotenv", "requests", "pandas"]

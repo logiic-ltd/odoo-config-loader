@@ -1,0 +1,7 @@
+
+external_id,name,type,sales_price,income_account_external_id,uom,category,taxes
+PRD_CONSULT_OPD,Consultation (OPD),service,5000,ACC_CONSULT,Units,Healthcare,Tax 0%
+PRD_LAB_CBC,Lab Test - CBC,service,10000,ACC_LAB,Units,Healthcare,Tax 0%
+PRD_IMG_XRAY,Imaging - X-ray,service,15000,ACC_IMG,Units,Healthcare,Tax 0%
+PRD_INPAT_DAY,Inpatient Bed (per day),service,20000,ACC_INPAT,Units,Healthcare,Tax 0%
+PRD_DRUG_AMOX,Amoxicillin 500mg,product,2000,ACC_PHARM,Units,Drugs,Tax 0%

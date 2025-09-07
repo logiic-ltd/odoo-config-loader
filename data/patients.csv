@@ -1,0 +1,4 @@
+
+external_id,name,phone,email,pricelist_external_id
+PT_0001,John Doe,0788000111,john@example.com,PL_RAMA
+PT_0002,Jane Selfpay,0788000222,,PL_SELF_PAY

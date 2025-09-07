@@ -1,0 +1,7 @@
+
+external_id,code,name,user_type,deprecated
+ACC_CONSULT,7001,Consultation Revenue,Income,false
+ACC_LAB,7002,Lab Revenue,Income,false
+ACC_IMG,7003,Imaging Revenue,Income,false
+ACC_INPAT,7004,Inpatient Revenue,Income,false
+ACC_PHARM,7005,Pharmacy Revenue,Income,false
